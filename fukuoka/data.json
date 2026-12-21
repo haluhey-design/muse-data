@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T00:56:00+08:00",
+  "updatedAt": "2026-12-21T13:40:00+09:00",
   "syncNotes": "福岡行程（分享版）公開資料。頁面載入時 fetch 本檔，成功以此為預設資料、失敗用頁面內嵌資料。data=行程/待辦/願望/天氣/匯率，places=美食店家（含 IG Reel 連結），foodCategories=美食分類，spotMapQueries/lodgingMapLinks/detailMapLinks=Google Maps 位置查詢對照。所有 id 為穩定 id，不可變更或重用；刪除預設項目時把 id 加進 removed 對應陣列，避免訪客本機編輯快照把已刪項目復活。不得放入租車預約號等私人資訊。",
   "data": {
     "days": [
@@ -919,6 +919,15 @@
         "due_time": "15:00",
         "done": 0,
         "sort": 6
+      },
+      {
+        "id": 8,
+        "title": "自駕路況 JARTIC 每天07:00查看",
+        "detail": "https://www.jartic.or.jp/ 12/22-28每天07:00（日本時間）查看當天自駕路線路況：封路、鏈條/冬胎規制、事故壅塞、降雪結冰。阿勇會主動回報。",
+        "due_date": "2026-12-22",
+        "due_time": "07:00",
+        "done": 0,
+        "sort": 7
       }
     ],
     "wishes": [
